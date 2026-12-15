@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- HUD panel: dark surface, thin border, a short red tick on the top-left edge -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/ebox_surface" />
+            <stroke android:width="1dp" android:color="@color/ebox_line" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+    <item
+        android:width="28dp"
+        android:height="2dp"
+        android:gravity="top|start"
+        android:left="14dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/ebox_red" />
+            <corners android:radius="1dp" />
+        </shape>
+    </item>
+</layer-list>

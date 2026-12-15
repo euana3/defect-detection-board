@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ebox_bg"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="28dp">
+
+    <ImageView
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:contentDescription="@string/app_name"
+        android:src="@drawable/ic_logo" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:fontFamily="@font/orbitron_bold"
+        android:letterSpacing="0.2"
+        android:text="@string/brand_title"
+        android:textColor="@color/ebox_ink"
+        android:textSize="30sp" />
+
+    <TextView
+        style="@style/EBox.Label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/brand_subtitle"
+        android:textColor="@color/ebox_red"
+        android:textSize="12sp" />
+
+    <TextView
+        style="@style/EBox.Label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="@string/launcher_tag" />
+
+    <View
+        android:layout_width="48dp"
+        android:layout_height="2dp"
+        android:layout_marginTop="28dp"
+        android:layout_marginBottom="28dp"
+        android:background="@color/ebox_red" />
+
+    <TextView
+        style="@style/EBox.Label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:text="@string/launcher_choose" />
+
+    <!-- On RealWear, saying the button text clicks the button -->
+    <Button
+        android:id="@+id/btnRealWear"
+        style="@style/EBox.Button"
+        android:layout_width="280dp"
+        android:layout_height="58dp"
+        android:text="@string/realwear_mode" />
+
+    <Button
+        android:id="@+id/btnDisplay"
+        style="@style/EBox.Button.Outlined"
+        android:layout_width="280dp"
+        android:layout_height="58dp"
+        android:layout_marginTop="12dp"
+        android:text="@string/display_mode"
+        android:textSize="13sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:text="@string/choose_mode"
+        android:textColor="@color/ebox_muted"
+        android:textSize="12sp" />
+</LinearLayout>

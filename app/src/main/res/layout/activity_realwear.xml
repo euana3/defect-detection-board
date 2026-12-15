@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <androidx.camera.view.PreviewView
+        android:id="@+id/preview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- While detecting (synced mode): the analysed frame, so the boxes always line up -->
+    <ImageView
+        android:id="@+id/syncedView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#000000"
+        android:contentDescription="@null"
+        android:scaleType="fitCenter"
+        android:visibility="gone" />
+
+    <com.eboard.defect.realwear.OverlayView
+        android:id="@+id/overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <TextView
+        android:id="@+id/bannerText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:background="#CC37474F"
+        android:gravity="center"
+        android:padding="8dp"
+        android:text="@string/detection_stopped"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|start"
+        android:layout_margin="6dp"
+        android:background="#99000000"
+        android:padding="6dp"
+        android:textColor="#FFFFFF"
+        android:textSize="13sp" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="6dp"
+        android:orientation="vertical">
+
+        <!-- On RealWear, saying the button text clicks the button -->
+        <Button
+            android:id="@+id/btnStart"
+            style="@style/RealWearButton"
+            android:text="@string/start_detection" />
+
+        <Button
+            android:id="@+id/btnStop"
+            style="@style/RealWearButton"
+            android:text="@string/stop_detection" />
+
+        <Button
+            android:id="@+id/btnFocus"
+            style="@style/RealWearButton"
+            android:text="@string/focus" />
+
+        <Button
+            android:id="@+id/btnMode"
+            style="@style/RealWearButton"
+            android:text="@string/change_mode" />
+    </LinearLayout>
+</FrameLayout>

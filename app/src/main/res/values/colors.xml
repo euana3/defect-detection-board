@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- E Board HUD palette. Change these to retune the whole app. -->
+<resources>
+    <color name="ebox_bg">#07090C</color>          <!-- screen background -->
+    <color name="ebox_surface">#0E1217</color>     <!-- panels -->
+    <color name="ebox_surface2">#151B22</color>    <!-- raised elements, inputs -->
+    <color name="ebox_line">#232C37</color>        <!-- panel borders -->
+    <color name="ebox_ink">#E8EDF2</color>         <!-- main text -->
+    <color name="ebox_muted">#8592A0</color>       <!-- labels, secondary text -->
+    <color name="ebox_red">#FF2E3F</color>         <!-- brand accent -->
+    <color name="ebox_red_dark">#B00C22</color>
+    <color name="ebox_red_glow">#33FF2E3F</color>  <!-- 20% red, for glows and tints -->
+    <color name="ebox_green">#2BE38B</color>       <!-- connected / OK -->
+    <color name="ebox_amber">#FFB020</color>       <!-- connecting / warning -->
+</resources>

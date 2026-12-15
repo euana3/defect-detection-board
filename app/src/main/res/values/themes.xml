@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Always dark, red accent. Screens that draw their own header use .NoActionBar. -->
+    <style name="Theme.EBox" parent="Theme.Material3.Dark">
+        <item name="colorPrimary">@color/ebox_red</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">@color/ebox_red_dark</item>
+        <item name="colorOnPrimaryContainer">#FFFFFF</item>
+        <item name="colorSecondary">@color/ebox_red</item>
+        <item name="colorAccent">@color/ebox_red</item>
+        <item name="colorSurface">@color/ebox_surface</item>
+        <item name="colorOnSurface">@color/ebox_ink</item>
+        <item name="colorSurfaceVariant">@color/ebox_surface2</item>
+        <item name="colorOnSurfaceVariant">@color/ebox_muted</item>
+        <item name="colorSurfaceContainer">@color/ebox_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/ebox_surface2</item>
+        <item name="colorSurfaceContainerHighest">@color/ebox_surface2</item>
+        <item name="colorOutline">@color/ebox_line</item>
+        <item name="colorOutlineVariant">@color/ebox_line</item>
+        <item name="android:colorBackground">@color/ebox_bg</item>
+        <item name="android:windowBackground">@color/ebox_bg</item>
+        <item name="android:statusBarColor">@color/ebox_bg</item>
+        <item name="android:navigationBarColor">@color/ebox_bg</item>
+        <item name="android:textColorPrimary">@color/ebox_ink</item>
+        <item name="android:textColorSecondary">@color/ebox_muted</item>
+        <item name="actionBarStyle">@style/EBox.ActionBar</item>
+    </style>
+
+    <style name="Theme.EBox.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- History screens keep an action bar, styled to blend in -->
+    <style name="EBox.ActionBar" parent="Widget.Material3.ActionBar.Solid">
+        <item name="background">@color/ebox_bg</item>
+        <item name="titleTextStyle">@style/EBox.ActionBarTitle</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <style name="EBox.ActionBarTitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">@font/orbitron_bold</item>
+        <item name="android:textColor">@color/ebox_ink</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <!-- RealWear screen and the image viewer: black, full screen -->
+    <style name="Theme.EBox.Fullscreen" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/ebox_red</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+
+    <!-- ====== text ====== -->
+    <!-- Small uppercase section labels, e.g. "LINK", "BOARD", "MODEL" -->
+    <style name="EBox.Label" parent="">
+        <item name="android:fontFamily">@font/jetbrains_mono_bold</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:letterSpacing">0.18</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">@color/ebox_muted</item>
+    </style>
+
+    <!-- Data readouts -->
+    <style name="EBox.Readout" parent="">
+        <item name="android:fontFamily">@font/jetbrains_mono</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/ebox_ink</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+    </style>
+
+    <!-- ====== buttons ====== -->
+    <style name="EBox.Button" parent="Widget.Material3.Button">
+        <item name="android:fontFamily">@font/orbitron_bold</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textSize">13sp</item>
+        <item name="cornerRadius">10dp</item>
+        <item name="backgroundTint">@color/ebox_red</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+
+    <style name="EBox.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:fontFamily">@font/orbitron_bold</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:textSize">11sp</item>
+        <item name="cornerRadius">10dp</item>
+        <item name="strokeColor">@color/ebox_line</item>
+        <item name="android:textColor">@color/ebox_ink</item>
+        <item name="iconTint">@color/ebox_ink</item>
+    </style>
+
+    <!-- Board A / Board B segmented toggle -->
+    <style name="EBox.Button.Segment" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:fontFamily">@font/orbitron_bold</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:textSize">12sp</item>
+        <item name="strokeColor">@color/ebox_line</item>
+        <item name="android:textColor">@color/segment_text</item>
+        <item name="backgroundTint">@color/segment_bg</item>
+    </style>
+
+    <style name="RealWearButton" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:minHeight">40dp</item>
+        <item name="android:alpha">0.85</item>
+    </style>
+</resources>

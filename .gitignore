@@ -1,0 +1,32 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+app/src/main/cpp/ncnn-*/
+
+# built apps
+*.apk
+*.aab
+
+# signing keys - never share
+*.jks
+*.keystore
+keystore.properties
+
+# trained models and model packages
+*.zip
+*.param
+*.bin
+*.pt
+*.onnx
+
+# photos and exports
+*.jpg
+*.jpeg
+*.JPG

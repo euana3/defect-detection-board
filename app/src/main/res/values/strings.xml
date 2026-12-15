@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">E Board Defect Inspection</string>
+
+    <!-- Launcher -->
+    <string name="choose_mode">Choose how this device is used.\nYou only choose once.</string>
+    <string name="realwear_mode">RealWear mode</string>
+    <string name="display_mode">Display Mode</string>
+    <string name="change_mode">Change Mode</string>
+    <string name="change_mode_msg">Go back to the mode selection screen?</string>
+    <string name="yes_change">Change</string>
+
+    <!-- RealWear -->
+    <string name="start_detection">Start detection</string>
+    <string name="stop_detection">Stop detection</string>
+    <string name="detection_stopped">Detection stopped</string>
+    <string name="scanning">Scanning…</string>
+    <string name="defect_prefix">DEFECT: </string>
+    <string name="no_model_yet">No model for %1$s yet</string>
+    <string name="model_error">Model problem: %1$s</string>
+    <string name="camera_permission_needed">Camera permission is needed for detection</string>
+    <string name="camera_failed">Camera could not start: %1$s</string>
+    <string name="display_connected">Display connected</string>
+    <string name="display_waiting">Waiting for display - IP %1$s:%2$d</string>
+    <string name="status_model">Model: %1$s (%2$d classes, %3$s)</string>
+    <string name="status_no_model">No model loaded</string>
+
+    <!-- Display: connection -->
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="connect_title">Connect to RealWear</string>
+    <string name="searching">Looking for RealWear devices running E Board Defect Inspection in RealWear mode…</string>
+    <string name="tap_to_connect">Tap a RealWear to connect:</string>
+    <string name="or_type_ip">Or type the IP shown at the bottom of the RealWear screen:</string>
+    <string name="ip_hint">e.g. 192.168.43.25</string>
+    <string name="realwear">RealWear</string>
+    <string name="link_connected">%1$s\n%2$s</string>
+    <string name="link_connecting">CONNECTING ▸ %1$s…</string>
+    <string name="link_disconnected">OFFLINE ▸ tap Connect</string>
+    <string name="not_connected">Not connected to the RealWear</string>
+
+    <!-- Display: model -->
+    <string name="import_model">Import</string>
+    <string name="send_model">Send</string>
+    <string name="display_no_model">DISPLAY  ▸ no model for %1$s — tap Import</string>
+    <string name="display_model">DISPLAY  ▸ %1$s · %4$d px · %5$.1f MB\nCLASSES  ▸ %3$s (%2$d)</string>
+    <string name="realwear_unknown">REALWEAR ▸ offline</string>
+    <string name="realwear_model">REALWEAR ▸ %1$s · %2$s · %3$s</string>
+    <string name="realwear_no_model">REALWEAR ▸ no model for %1$s — tap Send</string>
+    <string name="realwear_model_error">REALWEAR ▸ error: %1$s</string>
+    <string name="sending_model">REALWEAR ▸ receiving %1$s model…</string>
+    <string name="model_sent">Model loaded</string>
+    <string name="model_failed">Model not loaded</string>
+    <string name="import_first">Import a model for %1$s first</string>
+    <string name="reading_zip">Reading zip…</string>
+    <string name="import_title">Import model for %1$s</string>
+    <string name="import_failed">Import failed</string>
+    <string name="import_summary">Found an NCNN detection model (%1$.1f MB) with %2$d class names. Check the details below.</string>
+    <string name="model_name">Model name</string>
+    <string name="class_names">Class names - one per line, in training order</string>
+    <string name="input_size">Input size (the size it was exported at)</string>
+    <string name="use_gpu">Use GPU on RealWear (faster)</string>
+    <string name="save_model">Save</string>
+    <string name="model_saved_connect">Model saved. Connect to the RealWear and tap Send to RealWear.</string>
+    <string name="realwear_needs_model">The RealWear is not ready with the %1$s model yet - wait a moment</string>
+
+    <!-- Display: live + controls -->
+    <string name="no_video">Connect to the RealWear to see its camera</string>
+    <string name="live_detecting">Detecting · %1$.1f fps</string>
+    <string name="live_preview">Preview - detection stopped</string>
+    <string name="maximise">Maximise</string>
+    <string name="minimise">Minimise</string>
+    <string name="start">START</string>
+    <string name="stop">STOP</string>
+    <string name="capture">Capture</string>
+    <string name="captured">Image saved to this inspection</string>
+    <string name="capture_needs_start">Start detection first - images are saved into the running inspection</string>
+    <string name="not_recording">○ STANDBY ▸ inspections record while detecting</string>
+    <string name="recording">● REC ▸ %1$d images</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="conf_label">Confidence threshold: %1$d%%</string>
+    <string name="conf_help">Higher = fewer, surer detections. Lower = catches more, more false alarms.</string>
+    <string name="interval_label">Auto-save the same defect at most every %1$d s</string>
+    <string name="interval_help">Stops one defect in view from saving hundreds of identical images.</string>
+    <string name="gpu_help">If boxes look wrong or never appear, turn this off (the model is re-sent).</string>
+
+    <!-- History -->
+    <string name="history">Inspection history</string>
+    <string name="history_empty">No inspections yet.\nThey appear here after you press START on the main screen.</string>
+    <string name="inspection">Inspection</string>
+    <string name="inspection_empty">No images saved in this inspection</string>
+    <string name="images_count">%1$d images</string>
+    <string name="no_defects">no defects</string>
+    <string name="minutes">%1$d min</string>
+    <string name="in_progress">(in progress)</string>
+    <string name="model_and_device">%1$s   ▸ %2$s</string>
+    <string name="delete">Delete</string>
+    <string name="delete_inspection">Delete inspection?</string>
+    <string name="delete_inspection_msg">This deletes the inspection and its %1$d images.</string>
+    <string name="delete_image">Delete this image?</string>
+    <string name="cannot_delete_active">This inspection is still running. Stop detection first.</string>
+    <string name="defect_image">Defect image</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+
+    <string name="board_label">Board</string>
+    <string name="realwear_other_board">REALWEAR ▸ switching from %1$s…</string>
+    <string name="stop_before_switch">Stop detection before changing the board or its model</string>
+    <string name="wait_for_model">Wait until the model has been sent to the RealWear</string>
+
+    <string name="brand_title">E BOARD</string>
+    <string name="brand_subtitle">Defect inspection</string>
+    <string name="label_link">Link</string>
+    <string name="label_model">Model status</string>
+    <string name="board_a">Board A</string>
+    <string name="board_b">Board B</string>
+    <string name="launcher_tag">Inspection system</string>
+    <string name="launcher_choose">Select device role</string>
+
+    <string name="focus">Focus</string>
+    <string name="focus_mode">Camera focus (RealWear)</string>
+    <string name="fixed_focus">Fixed distance (no hunting - best at a set inspection distance)</string>
+    <string name="focus_cm_label">Focus distance: %1$d cm</string>
+    <string name="focus_help">Off = autofocus. Say "Focus" on the RealWear or tap the focus button to refocus on the centre.</string>
+    <string name="focusing">Focusing on the centre…</string>
+
+    <string name="synced_view">RealWear: show the analysed frame instead of the live camera</string>
+    <string name="synced_help">Off (recommended) = smooth live camera; the boxes follow your head movement between detections. On = the picture only changes when a detection finishes.</string>
+
+    <string name="tuning_speed">Testing GPU and CPU speed… (once per model)</string>
+    <string name="realwear_tuning">REALWEAR ▸ testing GPU / CPU speed… (a few seconds)</string>
+    <string name="subs_line">SUB-TYPE ▸ %1$s</string>
+    <string name="import_subs">Also found sub-category classifiers: %1$s. Boxes of these classes will show their sub-category; other classes show just the defect class.</string>
+    <string name="speed_line">SPEED    ▸ %1$s</string>
+
+    <string name="pane_detected">Detected</string>
+    <string name="pane_original">Original</string>
+    <string name="no_original">No original for this image\n(saved before this feature was added)</string>
+    <string name="save_original">Save original</string>
+    <string name="save_all_originals">Save all originals to gallery</string>
+    <string name="saving_originals">Saving originals…</string>
+    <string name="saved_to_gallery">Saved to gallery</string>
+    <string name="saved_originals_msg">%1$d original pictures (without labels) saved to the album "%2$s".\n\nFind them in the Photos / Gallery app, or on a PC over USB in DCIM/%2$s.</string>
+    <string name="no_original_older">%1$d older images have no original (saved before this feature) and were skipped.</string>
+    <string name="saved_one_original">Original saved to the "%1$s" album</string>
+    <string name="save_failed">Could not save: %1$s</string>
+
+    <string name="centre_area">Faster: detect only in the centre of the view</string>
+    <string name="centre_help">About 2× faster. The RealWear checks the middle of the picture (marked with a frame) at the same detail as before; look straight at the area you inspect.</string>
+
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+</resources>

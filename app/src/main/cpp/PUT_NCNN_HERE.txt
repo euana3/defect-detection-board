@@ -1,0 +1,7 @@
+Unzip ncnn-YYYYMMDD-android-vulkan.zip into THIS folder.
+
+Download it from https://github.com/Tencent/ncnn/releases
+(pick the newest file ending in -android-vulkan.zip)
+
+After unzipping you should have:
+  app/src/main/cpp/ncnn-YYYYMMDD-android-vulkan/arm64-v8a/...
